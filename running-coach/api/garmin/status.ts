@@ -1,5 +1,5 @@
-import { guard, json } from '../_lib/http';
-import { garminConfigured, GarminError, getToken } from '../_lib/garmin';
+import { guard, json } from '../_lib/http.js';
+import { garminConfigured, GarminError, getToken } from '../_lib/garmin.js';
 
 export async function GET(req: Request): Promise<Response> {
   const denied = guard(req);

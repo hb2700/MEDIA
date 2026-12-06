@@ -1,5 +1,5 @@
-import { appCodeConfigured, isAuthorized, json } from './_lib/http';
-import { garminConfigured } from './_lib/garmin';
+import { appCodeConfigured, isAuthorized, json } from './_lib/http.js';
+import { garminConfigured } from './_lib/garmin.js';
 
 // État du serveur. Sans code valide, ne révèle que le minimum.
 export function GET(req: Request): Response {

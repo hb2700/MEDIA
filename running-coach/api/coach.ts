@@ -2,7 +2,7 @@
 // L'IA ne calcule pas le programme : elle interprète et explique à partir des données
 // fournies par le moteur de règles. Les signaux d'alerte médicaux sont traités côté app avant.
 import Anthropic from '@anthropic-ai/sdk';
-import { guard, json } from './_lib/http';
+import { guard, json } from './_lib/http.js';
 
 const SYSTEM = `Tu es le coach running personnel de l'utilisateur, dans son application. Réponds en français, tutoiement, ton chaleureux mais honnête et direct. Réponses courtes (3 à 8 phrases), concrètes, adaptées au téléphone, sans titres markdown.
 

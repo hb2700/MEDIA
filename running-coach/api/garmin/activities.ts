@@ -1,5 +1,5 @@
-import { guard, json } from '../_lib/http';
-import { garminGet, GarminError, mapActivity } from '../_lib/garmin';
+import { guard, json } from '../_lib/http.js';
+import { garminGet, GarminError, mapActivity } from '../_lib/garmin.js';
 
 // Liste des dernières activités Garmin, converties au format de l'app (lecture seule).
 export async function GET(req: Request): Promise<Response> {
